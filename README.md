@@ -1,4 +1,4 @@
-# 🐾 PetIA Shop — Dashboard Web Inteligente de Mascotas
+#  PetIA Shop — Dashboard Web Inteligente de Mascotas
 
 > Aprendizaje Automático · Unidad III
 > Ingeniería en Sistemas Computacionales · TESJo
@@ -11,7 +11,7 @@ tiempo real a través de un dashboard.
 
 ------------------------------------------------------------------------
 
-## 📑 Tabla de Contenidos
+## Tabla de Contenidos
 
 1. Tecnologías Utilizadas
 2. Estructura del Proyecto
@@ -21,7 +21,7 @@ tiempo real a través de un dashboard.
 
 ------------------------------------------------------------------------
 
-## 🛠 Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 | Capa                 | Tecnologías                                      |
 |----------------------|--------------------------------------------------|
@@ -31,7 +31,7 @@ tiempo real a través de un dashboard.
 
 ------------------------------------------------------------------------
 
-## 📂 Estructura del Proyecto
+## Estructura del Proyecto
 
 PetIA-Shop/
 │
@@ -63,15 +63,15 @@ PetIA-Shop/
 
 ------------------------------------------------------------------------
 
-## ✨ Características Implementadas
+## Características Implementadas
 
-### 📊 Administración del Dataset (I1)
+### Administración del Dataset (I1)
 - Carga y validación del CSV
 - Contador dinámico de registros
 - Tabla paginada con filtros
 - Gráficas exploratorias
 
-### 🧠 Entrenamiento (I2)
+### Entrenamiento (I2)
 - División estricta de datos (75% train · 15% validación · 10% test)
   sin fugas de información
 - Comparación automática de tres clasificadores:
@@ -79,22 +79,22 @@ PetIA-Shop/
   - Árbol de Decisión
   - Random Forest
 
-### 🔍 Clasificación (I2)
+### Clasificación (I2)
 - Formulario con las 5 características (peso, altura, edad, actividad, pelaje)
 - Predicción del tipo de mascota
 - Probabilidades por cada clase
 
-### 📈 Métricas de Evaluación (I2)
+### Métricas de Evaluación (I2)
 - Error total (1 - accuracy)
 - FPR macro
 - FNR macro
 - F1-score
 - Matriz de confusión (sobre el conjunto de prueba)
 
-### 🧩 Agrupamiento K-means (I3)
+### Agrupamiento K-means (I3)
 - Módulo preparado para descubrir perfiles semejantes sin usar etiquetas
 
-### 🔗 Asociación Apriori (I3)
+### Asociación Apriori (I3)
 - Módulo preparado para descubrir reglas entre características con
   soporte, confianza y lift
 
@@ -102,12 +102,12 @@ PetIA-Shop/
 
 ## 🚀 Instalación y Ejecución
 
-### 1️⃣ Clonar el repositorio
+### Clonar el repositorio
 
 git clone https://github.com/TU_USUARIO/PetIA-Shop.git
 cd PetIA-Shop
 
-### 2️⃣ Crear y activar un entorno virtual
+### Crear y activar un entorno virtual
 
 python -m venv venv
 
@@ -117,21 +117,20 @@ venv\Scripts\activate
 # macOS / Linux
 source venv/bin/activate
 
-### 3️⃣ Instalar las dependencias
+### Instalar las dependencias
 
 pip install -r requirements.txt
 
-### 4️⃣ Ejecutar la aplicación
+### Ejecutar la aplicación
 
 python app.py
 
-### 5️⃣ Abrir en el navegador
+### Abrir en el navegador
 
 Visita http://127.0.0.1:5000 para ver el dashboard en funcionamiento.
 
-------------------------------------------------------------------------
 
-## 👥 Equipo de Desarrollo
+## Equipo de Desarrollo
 
 | Integrante   | Rol                                                                 |
 |--------------|---------------------------------------------------------------------|
@@ -140,6 +139,5 @@ Visita http://127.0.0.1:5000 para ver el dashboard en funcionamiento.
 | Integrante 3 | Implementación de K-means, Apriori y generación de gráficas analíticas |
 | Integrante 4 | Documentación técnica, pruebas de calidad (QA) y demostración final |
 
-------------------------------------------------------------------------
 
 TESJo · Ingeniería en Sistemas Computacionales · Aprendizaje Automático — Unidad III
